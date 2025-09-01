@@ -1,0 +1,22 @@
+=========================================
+Integration Project Run: Mon Sep  1 20:54:06 UTC 2025
+=========================================
+Compile OK
+1) Add contact
+2) List contacts
+Choose: ---- Contacts ----
+Name: John Doe | Phone: 555-1234
+1) Add contact
+2) List contacts
+Choose: Enter name: Enter phone: Contact saved!
+1) Add contact
+2) List contacts
+Choose: ---- Contacts ----
+Name: John Doe | Phone: 555-1234
+Name: John Doe | Phone: 555-1234
+--- contacts.txt contents ---
+John Doe,555-1234
+John Doe,555-1234
+-----------------------------
+Backup created: project-backup.tar.gz
+=== Integration Project Finished Successfully ===

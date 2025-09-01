@@ -1,0 +1,8 @@
+Running contacts program...
+1) Add contact
+2) List contacts
+Choose: Invalid choice.
+Running contacts program...
+1) Add contact
+2) List contacts
+Choose: Invalid choice.
